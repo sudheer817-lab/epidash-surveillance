@@ -3,7 +3,7 @@
   "appName": "EPIDASH",
   "webDir": "www",
   "server": {
-    "url": "http://10.0.2.2:8501",
+    "url": "http://192.168.1.5:8501",
     "cleartext": true
   },
   "android": {
